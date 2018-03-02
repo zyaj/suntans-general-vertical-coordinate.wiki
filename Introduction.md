@@ -11,3 +11,4 @@ With the latest development, the basic information of this beta version can be s
 <br>**Culvert model(pressurized flow)**: Apply the iterative solver of subgrid bathymetry method and integrate the pressurized flow (culvert flow) into one simulations.</br>
 <br>**Suspended sediment transport**: Simulate the transport of multi-fraction suspended sediments and the formulation of bed forms.</br>
 <br>**Generalized vertical coordinate**: A hybrid/grid generalized vertical coordinate for unstructured-grid, nonhydrostatic ocean modeling (The current option is z-level, sigma, isopycnal, variational moving mesh and user-defined function).</br>
+<br>**Wave model**: Wave energy density model like SWAN (not fully tested). 
