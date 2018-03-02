@@ -1,1 +1,1 @@
-Welcome to the suntans-general-vertical-coordinate wiki!
+The [SUNTANS](https://github.com/ofringer/suntans) model
