@@ -1,1 +1,1 @@
-The [SUNTANS](https://github.com/ofringer/suntans) model aims for nonhydrostatic ocean modeling with unstructured grid. Its mathematical details have been described by Prof. Fringer in his [paper] (https://www.sciencedirect.com/science/article/pii/S1463500306000394) 
+The [SUNTANS](https://github.com/ofringer/suntans) model aims for nonhydrostatic ocean modeling with unstructured grid. Its mathematical details have been described by Prof. Fringer in his [paper](https://www.sciencedirect.com/science/article/pii/S1463500306000394) 
