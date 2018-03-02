@@ -6,4 +6,4 @@ The steps to quickly setup a new simulation with SUNTANS are shown:
 4. **Setup vertical coordinate**
 5. **Parameter setting**
 6. **Directory setup and commands to run**
-6. **Recommendation**
+7. **Recommendation**
