@@ -4,7 +4,7 @@ With the latest development, the basic information of this beta version can be s
 1. **Equation**: The model solves the nonhydrostatic Reynolds-averaged Navier Stokes Equation.
 2. **Time-steping schemes**: theta method, AI2 and AM2 for implicit scheme, AB2, AX2 and AB3 for explicit schemes.
 3. **Spacial schemes**: 2nd-order central-difference scheme for the calculation of gradients , and the TVD scheme for the momentum advection.
-4. **Modules**:
+4. **New Modules**:
 <br>**Hybrid grid**: Any arbitrary shape of grid cell or hybrid type of grid mesh.</br>
 <br>**Vegetation drag parameteriztion**: Parameterize the drag effects on momentum conservaton due to the existence of vegetation</br>
 <br>**Subgrid bathymetry and related parameterization**: Apply subgrid bathymetry method and Newton iteration to calculate free surface, resolve high-resolution bathymetry data and related parameterization for bottom drag and sediment transport.</br>
