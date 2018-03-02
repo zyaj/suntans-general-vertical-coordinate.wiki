@@ -1,5 +1,5 @@
 ## The setup of the source codes
-The source codes of the SUNTANS model can be divided into five categories.
+###The source codes of the SUNTANS model can be divided into five categories.
 1. **Main function**: suntans.c (the home function)
 2. **Grid processing**: grid.c (grid processing), gridio.c (IO for grid variables), partition.c (grid partition for multi-core processing)
 3. **Physical Equation solving**: boundaries.c (setup boundary condition), initialization.c (setup initial condition), phys.c (the core function to solve nonhydrostatic NS equations), physio.c (IO for physical variables), scalars.c (scalar transport, advection-diffusion equation), source.c (source term for scalar transport), state.c (setup density of water), turbulence.c (turbulence model, MY2.5), uservertcoordinate.c (define any vertical coordinate)
