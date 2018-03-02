@@ -5,7 +5,6 @@ For multi-core processing:
 2. ParMetis: This is required for the multi-core processing. It is a program to partition grid into different processors based on predefined grid 'weight'. ParMetis2.0 and 3.0 should work with this version.
 
 For grid generation:
-1. [triangle](https://www.cs.cmu.edu/~quake/triangle.html): It is a software can generate triangular grid.
+[triangle](https://www.cs.cmu.edu/~quake/triangle.html): It is a software can generate triangular grid.
 
-The home directory of all these components should be provided in Makefile.in if any of them are applied.
- 
+The home directory of all these components should be provided in Makefile.in if any of them are applied. More details can be found [here](https://web.stanford.edu/group/suntans/cgi-bin/documentation/user_guide/user_guide.html).
