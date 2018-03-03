@@ -1,4 +1,4 @@
-The [SUNTANS](https://github.com/ofringer/suntans) model aims for nonhydrostatic ocean modeling with unstructured grid. Its details have been described by Prof. Fringer ([paper link](https://www.sciencedirect.com/science/article/pii/S1463500306000394)). 
+The [SUNTANS](https://github.com/ofringer/suntans) model aims for nonhydrostatic ocean modeling with unstructured grid. Its details have been described by Prof. Fringer ([paper link](https://www.sciencedirect.com/science/article/pii/S1463500306000394)) of Stanford University. 
 
 With the latest development, the basic information of this beta version can be summarized as
 1. **Equation**: The model solves the nonhydrostatic Reynolds-averaged Navier Stokes Equation.
