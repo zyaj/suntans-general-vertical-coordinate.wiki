@@ -27,6 +27,15 @@ All the boundary conditions can be setup in the boundaries.c.
 * Sediment concentration: function BoundarySediment
 
 4. **initial condition**
+All initial condition can be setup in the initialization.c.
+
+* Water depth: function ReturnDepth
+* Free surface height: function ReturnFreeSurface
+* Salinity and temperature: function ReturnSalinity/ReturnTemperature
+* Wind stress: function ReturnWindSpeed/ReturnWindDirection
+* Culvert height: function ReturnCulvertTop
+* Marsh drag: function ReturnMarshHeight/ReturnMarshDragCoefficient
+
 5. **Setup vertical coordinate**
 6. **Parameter setting**
 7. **Directory setup and commands to run**
