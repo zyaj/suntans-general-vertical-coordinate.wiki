@@ -53,9 +53,7 @@ The steps to quickly setup a new simulation with SUNTANS are shown:
 * The commands to run the simulation can be found in the Makefile.
 * The number of cores can be setup in Makefile.
 * The customized command can be created in Makefile and the related .sh file.
-* The default command is:
-1. 'make clobber': clean up/reset the directory 
-2. 'make test': run the simulation
+* The default command is: 'make clobber': clean up/reset the directory; 'make test': run the simulation
 
 8. **Recommendation**
 * Always start with the existing test case! Find the most related test case first.
