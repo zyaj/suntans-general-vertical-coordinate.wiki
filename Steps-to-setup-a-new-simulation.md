@@ -22,7 +22,7 @@ The steps to quickly setup a new simulation with SUNTANS are shown:
 * Surface wind stress: function WindStress
 * Sediment concentration: function BoundarySediment
 
-4. **initial condition**
+4. **Initial condition**
 <br>All initial condition can be setup in the initialization.c.
 
 * Water depth: function ReturnDepth
