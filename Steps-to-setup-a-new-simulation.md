@@ -44,6 +44,11 @@ The steps to quickly setup a new simulation with SUNTANS are shown:
 * Please check the existing different examples for more details.
 
 6. **Parameter setting**
+* All the parameters are stored in a file called suntans.dat. For different parameters, please check the parameter dictionary for more details.
 
 7. **Directory setup and commands to run**
+
 8. **Recommendation**
+* Always start with the existing test case! Find the most related test case first.
+* Please learn some basic shell script to modify and create customized command to run a simulation.
+* In boundaries.c, there is a function called UserDefinedFunction, which can be used to debug and output anything you want. This function will be run at every time step.
