@@ -18,8 +18,13 @@ Here only the selected important parameters are described:
 * culvertmodel: 1 to turn on the culvert model, otherwise 0
 * marshmodel: 1 to turn on the marsh drag parameterization, otherwise 0
 * subgrid: 1 to turn on subgrid bathymetry, otherwise 0
-**
+* segN: number of segments of each edge to generate subgrid 
+* disN: number of discrete points to calculate Ac and Volume (minimum is 3) 
+* subgridmeth: 1 for regular subgrid method with edge segment, 2 for simple subgrid model with sub cell center depth, 3 for user defined function to define V, Ac and fluxh profile
+* subgriddpint: Ways to setup point depth for each subpoint in each cell. 1 for regular interpolation for depth 0 for user defined function
+* subgriddzfmeth: Ways to calculate flux height. 1 for upwind, 2 for central differencing
+* subgriderosionpara: Switch for erosion parameterization in subgrid bathymetry. 1 to use parameterization method to calculate erosion, otherwise 0. Only works for depth-integrated model.
+* subgriddragpara: Switch for drag parameterization in subgrid bathymetry. 1 to use parameterization method to calculate bottom drag, otherwise 0. Only works for depth-integrated model.
 * vertcoord: 0 for user defined arbitrary vertical coordinate, 1 for z-level of the original SUNTANS, 2 for isopycnal, 3 for sigma, 4 for variational moving mesh, 5 for the new z-level coordinate
 * dJdtmeth: Only works when wetdry=0. 1 for explicit scheme for the unsteadiness of layer thickness, 0 for implicit scheme.
 * dzfmeth: Switch to calculate flux height for each edge, 1 for upwind, 2 for laxwendroff, 3 for superbee, 4 for Van Leer, 5 central-differencing
-*
