@@ -35,8 +35,13 @@ All initial condition can be setup in the initialization.c.
 * Wind stress: function ReturnWindSpeed/ReturnWindDirection
 * Culvert height: function ReturnCulvertTop
 * Marsh drag: function ReturnMarshHeight/ReturnMarshDragCoefficient
+* Subgrid bathyemtry: function ReturnSubgridPointDepth/ReturnSubgridPointeDepth/ReturnSubCellArea/ReturnFluxHeight
+* Sediment transport: function ReturnSediment/ReturnSubgridErosionParameterizationEpslon
 
 5. **Setup vertical coordinate**
+All initial condition for any arbitrary vertical coordinate can be setup in the uservertcoordinate.c.
+If z-level is applied, the distribution of layer thickness is setup in initialization.c with function GetDZ, no more additional setup is required in this file. For isopycnal coordinate, 
+
 6. **Parameter setting**
 7. **Directory setup and commands to run**
 8. **Recommendation**
