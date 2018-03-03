@@ -1,8 +1,10 @@
 The steps to quickly setup a new simulation with SUNTANS are shown:
 1. **Horizontal grid preparation**
 <br>Any arbitrary-shape unstructured grid can be applied in the SUNTANS model. The only requirement is that the grid should be orthogonal, unless the accuracy of the proposed spacial discretization will decrease to the first-order accuracy. The input grid files include three files points.dat, edges.dat and cells.dat, which should have the following format for each row:
-* points.dat: 'point x','point y','type'
+* points.dat: 'point x','point y','type' 
+* If no point source is applied, the point type should be always 0. 
 * edges.dat: 'index of point 1','index of point','type','index of cell 1 with this edge','index of cell 2 with this edge'
+* The type of edge include 0 for interior/computational edge, 1 for closed boundary edge, 2 for inflow boundary edge, and 3 for tidal boundary edge. When an edge is set as type 3, the cell with this edge will be treated as tidal boundary cell. Their free surface height can be setup in the boundaries.c.
 * cells.dat: 'number of edge N','cell center x','cell center y',N*'index of point to form cell',N*'index of neighboring cells'
 * If one edge or cell locates at boundaries, replace the missing cells or neighboring cells with -1.
 
